@@ -1,0 +1,5 @@
+# Station assignments (instructor fills this in; validate.py warns if a student
+# records somewhere else). One line per student: username,first station,second station
+# Example:
+# jsmith,S1,S3
+username,first,second

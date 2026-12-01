@@ -1,7 +1,7 @@
 // swipe_logger.ino (v3) -- Metro 328, photocells on A0 (left) and A1 (right).
 // Records labeled windows straight from the Arduino IDE Serial Monitor.
 //
-// Serial Monitor settings: 115200 baud, line ending "New Line", timestamps OFF.
+// Serial Monitor settings: 9600 baud, line ending "New Line", timestamps OFF.
 //
 // 1. Type:  set <username> <station> <label>      e.g.  set jsmith S2 right
 //    (label is left, right, hover or other)
